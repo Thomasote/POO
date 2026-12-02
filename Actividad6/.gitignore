@@ -1,0 +1,4 @@
+bin/
+*.class
+contactos.txt
+contactos.txt.lock
